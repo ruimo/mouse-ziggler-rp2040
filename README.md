@@ -1,5 +1,11 @@
 # マウスジグラー（RP2040-USB 4MB版用）
 
+[![Build UF2](https://github.com/ruimo/mouse-ziggler-rp2040/actions/workflows/build.yml/badge.svg)](https://github.com/ruimo/mouse-ziggler-rp2040/actions/workflows/build.yml)
+[![Latest release](https://img.shields.io/github/v/release/ruimo/mouse-ziggler-rp2040)](https://github.com/ruimo/mouse-ziggler-rp2040/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/ruimo/mouse-ziggler-rp2040/total)](https://github.com/ruimo/mouse-ziggler-rp2040/releases)
+
+[English](README.en.md)
+
 AliExpressで買ったRP2040-USBミニ開発ボード（4MB版）向けの、自作マウスジグラーのファームウェアです。
 
 ## 動作
