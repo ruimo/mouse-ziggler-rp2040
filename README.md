@@ -22,7 +22,18 @@ AliExpressで買ったRP2040-USBミニ開発ボード（4MB版）向けの、自
 
 ## ビルド（GitHub Actions）
 
-pushするとGitHub ActionsがDockerでビルドし、`mouse_jiggler-uf2` というArtifactに `mouse_jiggler.uf2` が入ります。Actionsタブの実行結果からダウンロードしてください。
+`main` へのpush、pull request、手動実行（workflow_dispatch）でGitHub ActionsがDockerでビルドし、`mouse_jiggler-uf2` というArtifactに `mouse_jiggler.uf2` が入ります。Actionsタブの実行結果からダウンロードしてください（Artifactには保存期限があります）。
+
+### Releaseへの公開
+
+`v0.1.0` のような `v*` タグを打つと、同じワークフローがビルドして、そのタグのGitHub Releaseに `mouse_jiggler.uf2` を添付します。Releaseがなければ自動で作られます。
+
+```sh
+git tag v0.2.0
+git push origin v0.2.0
+```
+
+公開済みのUF2は [Releases](https://github.com/ruimo/mouse-ziggler-rp2040/releases) からダウンロードできます。
 
 ## 自分でビルドする場合（Docker）
 
