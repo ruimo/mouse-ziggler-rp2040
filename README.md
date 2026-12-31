@@ -40,7 +40,7 @@ git push origin v0.2.0
 ホストにコンパイラ等は入れず、Dockerの中で完結します。
 
 ```sh
-./build.sh
+sh build.sh
 ```
 
 初回はイメージ作成（Pico SDK 2.1.1 + TinyUSB + Armツールチェーン + picotoolの取得）で数分かかります。
@@ -61,9 +61,6 @@ docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src:ro" -v "$PWD/out:/out" 
 
 ## ケース
 
-こちらのを使用。
+[RP2040 USB shell](https://www.printables.com/model/1179418-rp2040-usb-shell) by [grohn3d](https://www.printables.com/@grohn3d) を使用しています（2つに分かれたケースの両側のファイルがあります）。
 
-https://www.printables.com/@grohn3d
-
-https://www.printables.com/model/1179418-rp2040-usb-shell/files
-http://creativecommons.org/licenses/by-nc-sa/4.0/
+ライセンス: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（表示・非営利・継承）
