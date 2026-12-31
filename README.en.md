@@ -66,6 +66,6 @@ SHA-256 of the distributed `mouse_jiggler.uf2`:
 
 ## Case
 
-Uses [RP2040 USB shell](https://www.printables.com/model/1179418-rp2040-usb-shell) by [grohn3d](https://www.printables.com/@grohn3d) (both halves of the two-part case are provided as separate files).
+Uses [RP2040 USB shell](https://www.printables.com/model/1179418-rp2040-usb-shell) by [grohn3d](https://www.printables.com/@grohn3d) (both halves of the two-part case are provided as separate files). My board is 18 mm wide, slightly wider than the original 17 mm design, so I widened the case by 1 mm before printing.
 
 License: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (Attribution-NonCommercial-ShareAlike)

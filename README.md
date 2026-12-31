@@ -67,6 +67,6 @@ docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src:ro" -v "$PWD/out:/out" 
 
 ## ケース
 
-[RP2040 USB shell](https://www.printables.com/model/1179418-rp2040-usb-shell) by [grohn3d](https://www.printables.com/@grohn3d) を使用しています（2つに分かれたケースの両側のファイルがあります）。
+[RP2040 USB shell](https://www.printables.com/model/1179418-rp2040-usb-shell) by [grohn3d](https://www.printables.com/@grohn3d) を使用しています（2つに分かれたケースの両側のファイルがあります）。手元の基板は幅18mmで元の設計（17mm）より少し広いため、幅方向に1mm広げて印刷しました。
 
 ライセンス: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)（表示・非営利・継承）
