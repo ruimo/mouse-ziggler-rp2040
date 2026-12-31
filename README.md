@@ -1,0 +1,49 @@
+# マウスジグラー（RP2040-USB 4MB版用）
+
+AliExpressで買ったRP2040-USBミニ開発ボード（4MB版）向けの、自作マウスジグラーのファームウェアです。
+
+## 動作
+
+- USB HIDマウスとしてだけ振る舞います。キーボード・シリアルポート・ストレージにはなりません。
+- 挿してから5秒後に1回、その後は25〜45秒ごとのランダムな間隔で、カーソルを右へ1ピクセル動かし、150ms後に左へ1ピクセル戻します。差し引きゼロで、クリックやホイールは一切送りません。
+- BOOTボタンを押すと一時停止／再開を切り替えられます。抜かずに止められます。
+- オンボードLEDがGP25に配線されているボードでは、動作中は点灯、一時停止中は消灯します（配線が違うボードでは光らないだけです）。
+- デバイス名は「Mouse Jiggler (self-built)」、メーカー名は「ruimo」として見えます。市販品のふりはしません。
+
+ソースは `main.c` と `usb_descriptors.c` の2ファイルだけです。上記以外の入出力・通信は一切ありません。
+
+## 書き込み方
+
+1. BOOTボタンを押しながらPCに挿すと、`RPI-RP2` というドライブが出ます。
+2. `mouse_jiggler.uf2` をそのドライブにコピーします。
+3. 自動で再起動してマウスとして認識されます。5秒後にカーソルが1ピクセル往復すれば成功です。
+
+※ RP2350版のボードには使えません（これはRP2040版用です）。2026-12-31に実機（RP2040-USB 4MB版）で書き込みと、xevでのMotionNotify（約150ms間隔の往復）を確認済みです。
+
+## ビルド（GitHub Actions）
+
+pushするとGitHub ActionsがDockerでビルドし、`mouse_jiggler-uf2` というArtifactに `mouse_jiggler.uf2` が入ります。Actionsタブの実行結果からダウンロードしてください。
+
+## 自分でビルドする場合（Docker）
+
+ホストにコンパイラ等は入れず、Dockerの中で完結します。
+
+```sh
+./build.sh
+```
+
+初回はイメージ作成（Pico SDK 2.1.1 + TinyUSB + Armツールチェーン + picotoolの取得）で数分かかります。
+終わると `out/mouse_jiggler.uf2` ができます。2回目以降はキャッシュが効いて速いです。
+
+手動でやる場合:
+
+```sh
+docker build -t mouse-jiggler-build .
+mkdir -p out
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src:ro" -v "$PWD/out:/out" mouse-jiggler-build
+```
+
+クローン基板のフラッシュチップがWinbond以外でも起動するよう、boot stage 2は汎用の `boot2_generic_03h` を使っています（Dockerfileで設定済み）。
+
+配布した `mouse_jiggler.uf2` のSHA-256:
+`f4ecb17d42bfd66dc1d1385920b022c4231a886077b0ae186b83baf474838a94`
