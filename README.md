@@ -63,5 +63,7 @@ docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src:ro" -v "$PWD/out:/out" 
 
 こちらのを使用。
 
+https://www.printables.com/@grohn3d
+
 https://www.printables.com/model/1179418-rp2040-usb-shell/files
 http://creativecommons.org/licenses/by-nc-sa/4.0/
