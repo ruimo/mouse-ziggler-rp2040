@@ -58,3 +58,10 @@ docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src:ro" -v "$PWD/out:/out" 
 
 配布した `mouse_jiggler.uf2` のSHA-256:
 `f4ecb17d42bfd66dc1d1385920b022c4231a886077b0ae186b83baf474838a94`
+
+## ケース
+
+こちらのを使用。
+
+https://www.printables.com/model/1179418-rp2040-usb-shell/files
+http://creativecommons.org/licenses/by-nc-sa/4.0/
