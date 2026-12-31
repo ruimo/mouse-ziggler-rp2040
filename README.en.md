@@ -6,7 +6,7 @@
 
 [日本語](README.md)
 
-Self-built mouse jiggler firmware for the RP2040-USB mini development board (4MB version) sold on AliExpress.
+Self-built mouse jiggler firmware for the [RP2040-USB mini development board (4MB version)](https://www.aliexpress.com/item/1005013005192659.html) sold on AliExpress.
 
 ## Behavior
 

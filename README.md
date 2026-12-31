@@ -6,7 +6,7 @@
 
 [English](README.en.md)
 
-AliExpressで買ったRP2040-USBミニ開発ボード（4MB版）向けの、自作マウスジグラーのファームウェアです。
+AliExpressで買った[RP2040-USBミニ開発ボード（4MB版）](https://ja.aliexpress.com/item/1005013005192659.html)向けの、自作マウスジグラーのファームウェアです。
 
 ## 動作
 
